@@ -1,8 +1,9 @@
 from textual.app import App, ComposeResult
-from user.login import Login
+from screens.user.login import Login
 from textual.widgets import Header, Footer
 
 class MyApp(App):
+    CSS_PATH = "styles/login.tcss"
     BINDINGS = [("escape", "quit", "Quit the app")]
     TITLE = "Expense Tracker"
     def compose(self) -> ComposeResult:
